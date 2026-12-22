@@ -91,7 +91,6 @@
 <img title="AWS" src="https://skillicons.dev/icons?i=aws"/>
 <img title="Azure" src="https://skillicons.dev/icons?i=azure"/>
 <img title="Cloudflare" src="https://skillicons.dev/icons?i=cloudflare"/>
-<img title="Figma" src="https://skillicons.dev/icons?i=figma"/>
 
 </td>
 
