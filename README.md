@@ -8,9 +8,9 @@
 
 <div align="left">
   <h4>
-    🎓 Graduanda em Análise e Desenvolvimento de Sistemas
-    <br>💻 Estudando desenvolvimento de software e boas práticas de programação
-    <br>🎯 Explorando back-end, APIs, banco de dados e integração de sistemas
+    🎓 Formada em Análise e Desenvolvimento de Sistemas
+    <br>💻 Desenvolvedora full-stack, criando aplicações web do front-end ao banco de dados
+    <br>🎯 Atuando com back-end, APIs, banco de dados e integração de sistemas
   </h4>
 </div>
 
@@ -36,7 +36,9 @@
 <img title="HTML5" src="https://skillicons.dev/icons?i=html"/>
 <img title="CSS3" src="https://skillicons.dev/icons?i=css"/>
 <img title="JavaScript" src="https://skillicons.dev/icons?i=js"/>
+<img title="TypeScript" src="https://skillicons.dev/icons?i=ts"/>
 <img title="React" src="https://skillicons.dev/icons?i=react"/>
+<img title="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind"/>
 
 </td>
 
@@ -71,6 +73,7 @@
 <img title="SQL Server" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"/>
 <img title="MySQL" src="https://skillicons.dev/icons?i=mysql"/>
 <img title="PostgreSQL" src="https://skillicons.dev/icons?i=postgresql"/>
+<img title="Supabase" src="https://skillicons.dev/icons?i=supabase"/>
 
 </td>
 
@@ -87,6 +90,7 @@
 <img title="Linux" src="https://skillicons.dev/icons?i=linux"/>
 <img title="AWS" src="https://skillicons.dev/icons?i=aws"/>
 <img title="Azure" src="https://skillicons.dev/icons?i=azure"/>
+<img title="Cloudflare" src="https://skillicons.dev/icons?i=cloudflare"/>
 <img title="Figma" src="https://skillicons.dev/icons?i=figma"/>
 
 </td>
